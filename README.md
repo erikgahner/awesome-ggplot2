@@ -149,6 +149,7 @@
 * {[ggstamp](https://evamaerey.github.io/ggstamp/)}: stamp_* as an API for annotation layers
 * {[ggstance](https://github.com/lionel-/ggstance)}: Horizontal ggplot2 components
 * {[ggsurveillance](https://ggsurveillance.biostats.dev/)}: Tools and 'ggplot2' Extensions for Infectious Disease Surveillance and Outbreak Investigation
+* {[ggswim](https://chop-cgtinformatics.github.io/ggswim/)}: Create Swimmer Plots with 'ggplot2'
 * {[ggpage](https://emilhvitfeldt.github.io/ggpage/)}: Creates Page Layout Visualizations in R
 * {[ggparallel](https://heike.github.io/ggparallel/)}: R package for creating hammock plots and parallel sets plots using the ggplot2 framework
 * {[ggperiodic](https://github.com/eliocamp/ggperiodic)}: Easy plotting of periodic data with ggplot2
@@ -533,6 +534,7 @@
 * {[ggsem](https://smin95.github.io/ggsem/)}: Interactively Visualize Structural Equation Modeling Diagrams
 * {[ggsmc](https://richardgeveritt.github.io/ggsmc/)}: Visualising Output from Sequential Monte Carlo Samplers and Ensemble-Based Methods
 * {[ggspec](https://github.com/clement-lee/ggspec)}: Extract and Compare 'ggplot2' Plot Specifications as Tidy Data Frames
+* {[ggstackedsurv](https://github.com/ABohynDOE/ggstackedsurv)}: Stacked Probability Plots for Multi-State Survival Models
 * {[ggstats](https://larmarange.github.io/ggstats/)}: Extension to ggplot2 for plotting stats
 * {[ggvegan](https://gavinsimpson.github.io/ggvegan/)}: ggplot-based plots for vegan
 * {[grafify](https://github.com/ashenoy-cmbi/grafify)}: Easy Graphs for Data Visualisation and Linear Models for ANOVA
