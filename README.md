@@ -267,7 +267,7 @@
 * {[ggeasy](https://github.com/jonocarroll/ggeasy)}: Easy Access to 'ggplot2' Commands
 * {[ggedit](https://github.com/yonicd/ggedit)}: Interactively edit ggplot layer aesthetics and theme definitions
 * {[ggfittext](https://github.com/wilkox/ggfittext)}: ggplot2 geoms to fit text into boxes
-* {[ggfx](https://github.com/thomasp85/ggfx)}: ggfx is a (currently experimantal) package that allows the use of various filters and shaders on ggplot2 layers
+* {[ggfx](https://github.com/thomasp85/ggfx)}: ggfx is a (currently experimental) package that allows the use of various filters and shaders on ggplot2 layers
 * {[ggGenshin](https://restlesstail.github.io/ggGenshin/)}: a collection of Genshin-styled color schemes
 * {[gghdx](https://github.com/OCHA-DAP/gghdx)}: HDX Theme, Scales, and Other Conveniences for 'ggplot2'
 * {[gglaplot](https://github.com/Greater-London-Authority/gglaplot)}: Makes graphics in the GLA style using ggplot2
@@ -376,7 +376,7 @@
 * {[gglogger](https://pwwang.github.io/gglogger/)}: Track 'ggplot2' Calls
 * {[ggmagnify](https://github.com/hughjonesd/ggmagnify)}: Create a magnified inset of part of a ggplot object
 * {[ggmemo](https://lindsay-lintelman.github.io/ggmemo/)}: Add Arrows, Labels, and Change Annotations to 'ggplot2' Charts
-* {[ggNestedBarChart](https://github.com/davedgd/ggNestedBarChart)}: An easier way to create nested, grouped, heirarchical bar charts with ggplot2
+* {[ggNestedBarChart](https://github.com/davedgd/ggNestedBarChart)}: An easier way to create nested, grouped, hierarchical bar charts with ggplot2
 * {[ggplotify](https://github.com/GuangchuangYu/ggplotify)}: Convert plot to grob and ggplot object
 * {[ggProfessional](https://www.marcellgranat.com/ggprofessional/)}: Manage ggplot themes, colors, logos and exporting
 * {[ggragged](https://mikmart.github.io/ggragged/)}: Ragged Grids for ggplot2
@@ -551,7 +551,7 @@
 * {[jskm](https://jinseob2kim.github.io/jskm/)}: R package for Kaplan-Meier Plot
 * {[jtools](https://jtools.jacob-long.com/)}: Tools for summarizing/visualizing regressions and other helpful stuff
 * {[KMunicate](https://ellessenne.github.io/KMunicate-package/)}: Create KMunicate-Style Plots
-* {[lindia](https://github.com/yeukyul/lindia)}: Extension package of linear regression diagonostic plots in ggplot2
+* {[lindia](https://github.com/yeukyul/lindia)}: Extension package of linear regression diagnostic plots in ggplot2
 * {[metrica](https://adriancorrendo.github.io/metrica/)}: Prediction Performance Metrics
 * {[mlr3viz](https://mlr3viz.mlr-org.com/)}: Visualizations for mlr3
 * {[moderndive](https://moderndive.github.io/moderndive/)}: R package for tidyverse-friendly introductory linear regression
