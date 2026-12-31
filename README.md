@@ -514,6 +514,7 @@
 * {[ggeffects](https://strengejacke.github.io/ggeffects/)}: Tidy Data Frames of Marginal Effects for ggplot2
 * {[ggESDA](https://github.com/kiangkiangkiang/ggESDA)}: An R package for Exploratory Symbolic Data Analysis using ggplot2
 * {[ggExametrika](https://kosugitti.github.io/ggExametrika/)}: Visualization of 'exametrika' Output Using 'ggplot2'
+* {[ggFishPlots](https://deepwaterimr.github.io/ggFishPlots/)}: Plot fish growth curves, length-weight relationships and maturity ogives with ggplot2
 * {[ggfixest](https://grantmcdermott.com/ggfixest/)}: Dedicated ggplot2 methods for fixest model objects
 * {[ggforestplotR](https://thatoneguy006.github.io/ggforestplotR/)}: Publication-Ready Forest Plots with 'ggplot2'
 * {[ggfortify](https://github.com/sinhrks/ggfortify)}: Define fortify and autoplot functions to allow ggplot2 to handle some popular R packages
